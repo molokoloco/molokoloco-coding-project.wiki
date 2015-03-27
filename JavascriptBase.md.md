@@ -8,6 +8,10 @@ Javascript Cheat Sheet :
 
   * http://overapi.com/javascript/
 
+Awesome JavaScript : A collection of awesome browser-side JavaScript libraries, resources and shiny things
+
+  * https://github.com/sorrycc/awesome-javascript
+
 Good advices here :
 
   * https://developer.mozilla.org/en/JavaScript/Reference/
