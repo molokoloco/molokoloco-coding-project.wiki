@@ -4,6 +4,10 @@
 
 ## JAVASCRIPT RELATED LINKS ##
 
+Mon support de cours JS "1ère année" - Julien Guézennec @ HETIC 2015 :
+
+  * https://docs.google.com/document/d/1j9KsH-YtlYuMhmcPRlqtNJ_JdrD2JUiErmwEUTWt23I/edit#
+
 Javascript Cheat Sheet :
 
   * http://overapi.com/javascript/
@@ -39,7 +43,6 @@ Good advices here :
 
 Ctrl + Maj + C
 .... ou F12 dans le navigateur...
-
 
   * Firefox, Firebug : http://getfirebug.com/wiki/index.php/Main_Page
   * http://code.google.com/intl/fr-FR/chrome/devtools/docs/overview.html
