@@ -338,8 +338,13 @@ $(document.body).click(function () {
     });
 });
 
-$('li').slice(2, 4).css('background-color', 'green');  
+// Catch a bunch of events
+$(element).on('blur focus focusin focusout load resize scroll unload click dblclick mousedown mouseup mousemove mouseover mouseout mouseenter mouseleave change select submit keydown keypress keyup error contextmenu', function( event) {
+	console.log('event', event);
+});
 
+$('li').slice(2, 4).css('background-color', 'green');  
+', event);
 // Toggle all checkboxes
 var tog = false; // or true if they are checked on load
 $('a').click(function() {
