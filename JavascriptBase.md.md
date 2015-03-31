@@ -21,6 +21,7 @@ Good advices here :
   * https://developer.mozilla.org/en/JavaScript/Reference/
   * http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml
   * http://bonsaiden.github.com/JavaScript-Garden/
+  * http://conceptf1.blogspot.sg/2013/11/best-resources-to-learn-javascript.html
   * https://developer.mozilla.org/en/Introduction_to_Object-Oriented_JavaScript
   * http://addyosmani.com/resources/essentialjsdesignpatterns/book/#designpatternsjquery
   * http://tech.pro/blog/1402/five-patterns-to-help-you-tame-asynchronous-javascript
