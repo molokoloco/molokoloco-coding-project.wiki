@@ -2007,6 +2007,8 @@ var sheet = (function() {
 
 // Usage
 sheet.insertRule("header { float: left; opacity: 0.8; }", 1);
+```
+
 This is especially useful when working on a dynamic, AJAX-heavy site.  If you set the style to a selector, you don't need to account for styling each element that may match that selector (now or in the future).
 
 ####matchesSelector
