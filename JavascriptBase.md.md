@@ -2014,6 +2014,7 @@ This is especially useful when working on a dynamic, AJAX-heavy site.  If you se
 ####matchesSelector
 Oftentimes we validate input before moving forward; ensuring a truthy value, ensuring forms data is valid, etc.  But how often do we ensure an element qualifies for moving forward?  You can use a matchesSelector function to validate if an element is of a given selector match:
 
+```
 function matchesSelector(el, selector) {
 	var p = Element.prototype;
 	var f = p.matches || p.webkitMatchesSelector || p.mozMatchesSelector || p.msMatchesSelector || function(s) {
