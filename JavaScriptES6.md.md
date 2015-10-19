@@ -534,4 +534,6 @@ Source : <a href="https://ponyfoo.com/articles/es6#introduction">https://ponyfoo
     <li>Read <a href="/articles/es6-modules-in-depth" aria-label="ES6 Modules in Depth on Pony Foo">ES6 Modules Additions in Depth</a></li>
 </ul>
 <p><sup><a href="#table-of-contents">(back to table of contents)</a></sup></p>
-<p>Time for a bullet point detox. Then again, I <em>did warn you</em> to read the <a href="/articles/tagged/es6-in-depth" aria-label="ES6 in Depth on Pony Foo">article series</a> instead. Don’t forget to subscribe and maybe even <a href="http://patreon.com/bevacqua" aria-label="My Patreon Account">contribute to keep Pony Foo alive</a>. Also, did you try the <a href="https://en.wikipedia.org/wiki/Konami_Code">Konami code</a> just yet?</p>
+
+<h4>JavaScript Classes and Instantiation Patterns</h4>
+<p><a href="http://www.ryanatkinson.io/javascript-instantiation-patterns/"><img src="http://imageshack.com/a/img911/5519/fxn2D3.png"/></a></p>
