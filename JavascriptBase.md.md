@@ -1523,8 +1523,15 @@ Debouncer.prototype = {
 ```
 ## DEBUG and CONSOLE ##
 
+New
 ```
+var debug = 'console' in window && true;
+var db = function() {};
+if (debug) db = console.log.bind(window.console);
+```
+Old
 
+```
 // Pour debugger X variables dans la console du navigateur...
 // "Ctrl + Maj + C" pour ouvrir la console
 
