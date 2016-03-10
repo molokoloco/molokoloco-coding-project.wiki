@@ -1426,3 +1426,51 @@ Here are more articles published in the pass you may be interested in:<br>
 </li><li><a href='http://www.hongkiat.com/blog/keep-css3-markup-slim/‎'>http://www.hongkiat.com/blog/keep-css3-markup-slim/‎</a>
 </li><li><a href='http://www.hongkiat.com/blog/css-priority-level/'>http://www.hongkiat.com/blog/css-priority-level/</a>
 </li><li><a href='http://www.hongkiat.com/blog/css3-pseudo-classes/'>http://www.hongkiat.com/blog/css3-pseudo-classes/</a>
+
+
+## Broken image
+
+http://bitsofco.de/styling-broken-images/
+
+`<img src="http://bitsofco.de/broken.jpg" alt="Kanye Laughing">  `
+
+<pre><code>img {  
+  font-family: 'Helvetica';
+  font-weight: 300;
+  line-height: 2;  
+  text-align: center;
+
+  width: 100%;
+  height: auto;
+  display: block;
+  position: relative;
+}
+
+img:before {  
+  content: " ";
+  display: block;
+
+  position: absolute;
+  top: -10px;
+  left: 0;
+  height: calc(100% + 10px);
+  width: 100%;
+  background-color: rgb(230, 230, 230);
+  border: 2px dotted rgb(200, 200, 200);
+  border-radius: 5px;
+}
+
+img:after {  
+  content: "\f127" " Broken Image of " attr(alt);
+  display: block;
+  font-size: 16px;
+  font-style: normal;
+  font-family: FontAwesome;
+  color: rgb(100, 100, 100);
+
+  position: absolute;
+  top: 5px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+}</code></pre>
