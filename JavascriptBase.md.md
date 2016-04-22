@@ -2034,4 +2034,32 @@ function matchesSelector(el, selector) {
 matchesSelector(document.getElementById('myDiv'), 'div.someSelector[some-attribute=true]')
 ```
 
+===JS Yield / Generator===
+
+https://medium.com/@devlucky/real-life-javascript-generators-80c810f82c5c#.jm3hgofiw
+
+```
+import request from 'request';
+import bluebird from 'bluebird';
+
+const ronQuotesAPI = 'https://ron-swanson-quotes.herokuapp.com/v2/quotes';
+const extractText = quote => JSON.parse(quote.body)[0];
+const asyncRequest = bluebird.promisifyAll(request);
+
+const getRonQuotes = bluebird.coroutine(function* () {
+  const quotes = [];
+
+  quotes.push(yield asyncRequest.getAsync(ronQuotesAPI));
+  quotes.push(yield asyncRequest.getAsync(ronQuotesAPI));
+  quotes.push(yield asyncRequest.getAsync(ronQuotesAPI));
+
+  return quotes.map(extractText);
+});
+
+getRonQuotes()
+  .then(console.log); // array with three quotes inside.
+```
+
+
+
 There you have it:  seven JavaScript functions that every developer should keep in their toolbox.  Have a function I missed?  Please share it!
