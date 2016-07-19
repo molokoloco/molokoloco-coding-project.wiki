@@ -24,6 +24,15 @@
 --- BASIC CMD ---------------------------------------------------------
 
 sudo... !
+sudo su
+
+```
+UP
+
+```
+apt-get update && apt-get safe-upgrade
+apt-get full-upgrade && apt-get install build-essential linux-headers-$(uname -r)
+apt-get autoclean && update-pciids && update-usbids.sh && update-usbids && reboot
 
 reboot
 init 6 (Restart machine)
