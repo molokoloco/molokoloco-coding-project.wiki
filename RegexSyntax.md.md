@@ -6,7 +6,6 @@
   * http://scriptular.com (Regex online testing)
 
 ```
-
 $page_web = 'http://www.google.fr/';
 $debut = 'Nombre de pages Web recensées par Google : ';
 $fin = '\.<\/font><\/p><\/center><\/body>';
@@ -15,6 +14,8 @@ $contenu_html = '';
 while (!feof ($page)) $contenu_html .= trim(fgets($page, 4096));
 preg_match("/$debut(.*)$fin/s", $contenu_html, $valeur);
 echo 'Le nombre de pages Web recensées par Google est de '.$valeur[1].'.';
+
+hashtag = text.match(/#(\w*[A-Za-z_]+\w*)/);
 
 ________________________________________________________________________
 
