@@ -431,6 +431,6 @@ Dreamweaver Search/replace with regexp
 
 Unique Cache name
 ```
-var myhash = JSON.stringify([mode, period, limit, page, epgChannelNumber, externalId, title, startTime, genres]).replace(/[\{\}\(\)\[\],:\. ]/g, '');
+var myhash = JSON.stringify([mode, period, limit, page, epgChannelNumber, externalId, title, startTime, genres]).replace(/[\{\}\(\)\[\],:\. "']/g, '');
 var cacheFile = configuration.dataDir+'/getLive-'+todayCache+'-'+myhash+'.json';
 ```
