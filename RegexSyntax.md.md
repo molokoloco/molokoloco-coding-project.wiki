@@ -428,3 +428,9 @@ Dreamweaver Search/replace with regexp
 // White space 
 ^\s*$
 ```
+
+Unique Cache name
+```
+var myhash = JSON.stringify([mode, period, limit, page, epgChannelNumber, externalId, title, startTime, genres]).replace(/[\{\}\(\)\[\],:\. ]/g, '');
+var cacheFile = configuration.dataDir+'/getLive-'+todayCache+'-'+myhash+'.json';
+```
