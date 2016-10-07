@@ -2060,6 +2060,11 @@ getRonQuotes()
   .then(console.log); // array with three quotes inside.
 ```
 
+Format dates with ease
+```
+(new Date()).toLocaleString('en-us', {month: 'long', day: 'numeric', year: 'numeric'});
+//=> August 17, 2016
+```
 
 
 There you have it:  seven JavaScript functions that every developer should keep in their toolbox.  Have a function I missed?  Please share it!
