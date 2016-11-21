@@ -1474,3 +1474,13 @@ img:after {
   width: 100%;
   text-align: center;
 }</code></pre>
+
+## night-vision-effect
+
+http://bennettfeely.com/image-effects/
+
+<pre><code>
+.night-vision-effect {
+    background-image: url(photo.jpg),radial-gradient(#ff8100,#000),repeating-linear-gradient(transparent,rgba(0,0,0,.1) 2.5px,transparent 5px);
+    background-blend-mode: overlay;
+}</code></pre>
