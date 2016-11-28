@@ -6,8 +6,11 @@
   * http://www.arthurkoziel.com/2008/05/02/git-configuration/
 
 ```
-
 ssh -v git@github.com
+
+# Initialize GIT repository and create initial commit
+$ git init
+$ git add -A; git commit -am "Awesome Module, day one"
 
 //---
 git add .
