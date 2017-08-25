@@ -5,6 +5,8 @@
   * http://www.regexper.com (Regex visualization)
   * http://scriptular.com (Regex online testing)
 
+Explaination : https://github.com/zeeshanu/learn-regex/blob/master/README-fr.md
+
 ```
 $page_web = 'http://www.google.fr/';
 $debut = 'Nombre de pages Web recensées par Google : ';
