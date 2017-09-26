@@ -11,6 +11,7 @@ Mon support de cours JS "1ère année" - Julien Guézennec @ HETIC 2015 :
 Javascript Cheat Sheet :
 
   * http://overapi.com/javascript/
+  * https://github.com/mbeaudru/modern-js-cheatsheet (new)
 
 Awesome JavaScript : A collection of awesome browser-side JavaScript libraries, resources and shiny things
 
