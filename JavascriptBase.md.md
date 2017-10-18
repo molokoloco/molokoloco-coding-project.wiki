@@ -2067,5 +2067,25 @@ Format dates with ease
 //=> August 17, 2016
 ```
 
+=== ASYNC and CATCH ALL ===
+
+```
+function breathe(amount) {
+    return new Promise((ya, nah) => {
+        if (amount < 500) {
+            nah('You need to go longer than that!');
+            return;
+        }
+        setTimeout(() => ya('Good job!'), amount);
+    });
+}
+
+async function go() {
+    const res = await breathe(600); // Good
+    const res2 = await breathe(300); // Rejected
+}
+
+go().catch(e => console.error(e));
+```
 
 There you have it:  seven JavaScript functions that every developer should keep in their toolbox.  Have a function I missed?  Please share it!
