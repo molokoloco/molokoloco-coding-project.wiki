@@ -2067,7 +2067,7 @@ Format dates with ease
 //=> August 17, 2016
 ```
 
-=== ASYNC and CATCH ALL ===
+### ASYNC and CATCH ALL
 
 ```
 function breathe(amount) {
@@ -2086,6 +2086,17 @@ async function go() {
 }
 
 go().catch(e => console.error(e));
+```
+
+### ARROW
+```
+function getTweets (uid) {
+  return fetch('https://api.users.com/' + uid)
+    .then(response => response.json())
+    .then(response => response.data)
+    .then(tweets => tweets.filter(tweet => tweet.stars > 50))
+    .then(tweets => tweets.filter(tweet => tweet.rts > 50))
+}
 ```
 
 There you have it:  seven JavaScript functions that every developer should keep in their toolbox.  Have a function I missed?  Please share it!
