@@ -2088,6 +2088,24 @@ async function go() {
 go().catch(e => console.error(e));
 ```
 
+### FINALLY
+```
+const fetchAndDisplay = ({ url, element }) => {
+  showLoadingSpinner();
+  fetch(url)
+    .then((response) => response.text())
+    .then((text) => {
+      element.textContent = text;
+    })
+    .catch((error) => {
+      element.textContent = error.message;
+    })
+    .finally(() => {
+      hideLoadingSpinner();
+    });
+};
+```
+
 ### ARROW
 ```
 function getTweets (uid) {
