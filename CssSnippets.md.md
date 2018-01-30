@@ -1484,3 +1484,10 @@ http://bennettfeely.com/image-effects/
     background-image: url(photo.jpg),radial-gradient(#ff8100,#000),repeating-linear-gradient(transparent,rgba(0,0,0,.1) 2.5px,transparent 5px);
     background-blend-mode: overlay;
 }</code></pre>
+
+## Custom emoji cursor
+
+<pre><code>
+html {
+		cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="18" style="font-size:14px"><text y="16">🦄</text></svg>'), auto;
+}</code></pre>
