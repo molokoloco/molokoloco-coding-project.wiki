@@ -3,6 +3,7 @@ _TODO ... CLEAN NOTES & ADD CSS3 BETTER SUPPORT !!!_
 
 # CSS TIPS #
 
+  * NEW LINK (2018) : https://medium.com/actualize-network/modern-css-explained-for-dinosaurs-5226febe3525
   * http://www.smashingmagazine.com/2009/10/05/mastering-css-coding-getting-started/
   * [CSS 3 Cheat Sheet](http://media.smashingmagazine.com/wp-content/uploads/images/css3-cheat-sheet/css3-cheat-sheet.pdf)
   * [HTML 5 Visual Cheat Sheet](http://www.box.net/shared/8qnxj922oc)
