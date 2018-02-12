@@ -2530,5 +2530,53 @@ var validateNumber = n => !isNaN(parseFloat(n)) && isFinite(n);
 
 *Icons made by [Smashicons](https://www.flaticon.com/authors/smashicons) from [www.flaticon.com](https://www.flaticon.com/) is licensed by [CC 3.0 BY](http://creativecommons.org/licenses/by/3.0/).*
 
+## Fetch with Promise against AWAIT
+
+```
+fetch("https://api.github.com/events")
+    .then(responseA => {
+        return responseA.json()
+    })
+    .then(events => {
+        if (events.length == 0) {
+            throw "No events."
+        }
+        const { actor : { login } } = events[0]
+        return fetch(`https://api.github.com/users/${login}`)
+    })
+    .then(responseB => {
+        return responseB.json()
+    })
+    .then(user => {
+        if (!user.name) {
+            console.log("unspecified")
+        } else {
+            console.log(user.name)
+        }
+    })
+    .catch(err => {
+        console.error(err)
+    })
+```
+It would get a little fancier using async/await:
+```
+try {
+    const responseA = await fetch("https://api.github.com/events")
+    const events = await responseA.json()
+    if (events.length == 0) {
+        throw "No events."
+    }
+    const { actor: { login } } = events[0]
+    const responseB = await fetch(`https://api.github.com/users/${login}`)
+    const user = await responseB.json()
+    if (!user.name) {
+        console.log("unspecified")
+    } else {
+        console.log(user.name)
+    }
+} catch (err) {
+    console.error(err)
+}
+```
 
 There you have it:  seven JavaScript functions that every developer should keep in their toolbox.  Have a function I missed?  Please share it!
