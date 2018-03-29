@@ -2579,4 +2579,33 @@ try {
 }
 ```
 
-There you have it:  seven JavaScript functions that every developer should keep in their toolbox.  Have a function I missed?  Please share it!
+
+## Best practices on how to work with collections in Javascript
+https://advancedweb.hu/2018/03/13/dos_donts_collection_processing/
+
+```
+// Don’t modify the elements in the iteratee:
+
+users.filter((user) => {
+	if (user.score < 0.7) {
+		user.lowrated = true;
+	}
+	return user.score > 0.5;
+})
+
+// users array is modified
+// Instead, do a map and copy the object:
+
+users
+	.filter(({score}) =>
+		score > 0.5
+	)
+	.map((user) =>
+		Object.assign({}, user, user.score < 0.7 ? {lowrated: true} : {})
+	)
+// Treat the input data as immutable. Processing should not change it in any way.
+```
+
+
+
+
