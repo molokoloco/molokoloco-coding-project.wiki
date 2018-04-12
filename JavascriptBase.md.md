@@ -12,6 +12,7 @@ Javascript Cheat Sheet :
 
   * http://overapi.com/javascript/
   * https://github.com/mbeaudru/modern-js-cheatsheet (new)
+  * https://medium.freecodecamp.org/here-are-examples-of-everything-new-in-ecmascript-2016-2017-and-2018-d52fa3b5a70e  (new)
 
 Awesome JavaScript : A collection of awesome browser-side JavaScript libraries, resources and shiny things
 
