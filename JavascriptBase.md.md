@@ -1531,6 +1531,12 @@ var debug = 'console' in window && true;
 var db = function() {};
 if (debug) db = console.log.bind(window.console);
 ```
+Dev
+```
+let $log = $('<xmp id="log"></xmp>').appendTo('body');
+let logIt = function(i) { $log.append('<p>'+JSON.stringify(i, null, 4)+'</p>'); };
+let log = function() { logIt.call(logIt, arguments); };
+```
 Old
 
 ```
