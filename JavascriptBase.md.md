@@ -321,6 +321,22 @@ var arr2 = dimensions.properties();
 var arr3 = properties(dimensions);
 var arr4 = Object.keys(dimensions);
 
+// Traductions rapides... ////
+
+// Dico + function :
+var trads = {
+    uk:  ['Email addresses','Passwords','Usernames','Website activity','Password hints','Geographic locations','Names','Professional skills','Years of professional experience','Employers','Job titles','Phone numbers','Salutations','Social media profiles','Dates of birth','Genders'],
+    fr: ['Adresses e-mail','Mots de passe','Noms d\'utilisateur','Activité du site Web','Indices de mot de passe','Emplacements géographiques','Noms','Compétences professionnelles','Années d\'expérience professionnelle','Employeurs','Emploi titres','Numéros de téléphone','Salutations','Profils de médias sociaux','Dates de naissance','Sexes']
+};
+
+var tradUk = (word) => trads.fr[trads.uk.findIndex(trad => trad == word)] || word; // 'Passwords' => 'Mots de passe'
+
+// ex :
+var breach = {
+    DataClasses: [ 'Email addresses', 'Names', 'Passwords', 'Phone numbers' ]
+};
+
+breach.DataClasses = breach.DataClasses.map(word => tradUk(word));
 
 // To transform the arguments object into an array you should make :
 function foo() {
