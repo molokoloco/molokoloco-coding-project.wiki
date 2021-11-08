@@ -29,7 +29,7 @@ Old menu to be updated #todo ^^
 <ul>
 <li><a href='PHPSyntax.md'>PHP tooltips</a></li>
 <li><a href='mySQLSyntax.md'>mySQL tooltips</a></li>
-<li><a href='HtAccess.md'>HTaccess (Apache)</a></li>
+<li><a href='HtAccess.md'>HtAccess (Apache)</a></li>
 <li><a href='LinuxCmdShell.md'>Linux tooltips</a></li>
 <li><a href='RegexSyntax.md'>REGEXP tooltips</a></li>
 <li><a href='CssSnippets.md'>CSS snippets</a></li>
@@ -40,6 +40,7 @@ Old menu to be updated #todo ^^
 </ul>
 <h4>Others Services Tips</h4>
 <ul>
+<li><a href='GitHub.md'>GitHub GIT</a></li>
 <li><a href='GoogleHack.md'>Go_Ogle</a> (Old)</li>
 <li><del><a href='GoogleWave.md'>Google Wave tooltips</a></del></li>
 <li><del><a href='TwittEr.md'>Twitter tooltips</a></del></li>
