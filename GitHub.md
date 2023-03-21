@@ -26,6 +26,11 @@ git checkout master // return to the master branch
 
 git push --force origin master // The evil ^^
 
+
+// Commit linear from orign
+git pull --rebase
+git rebase origin/master
+
 //---
 
 git status
