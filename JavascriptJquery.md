@@ -214,6 +214,8 @@ $.each({name: "John", lang: "JS"}, function(k, v){
     alert("Key: " + k + ", Value: " + v );
 });
 
+
+
 this.columns.each(function(item) { this.buildHeader(item); }, this);
 
 var css_link = $('<link>', {rel: 'stylesheet', type: 'text/css', href: 'style.css'});
@@ -231,6 +233,16 @@ $(window).load(function(){
         $('html:not(:animated),body:not(:animated)').scrollTop( destination );
     }
 });
+
+// Replace with NonBreaking space before ponctuation
+
+setTimeout(function() {
+	$('#main').find('*').contents().filter(function(){ // https://stackoverflow.com/questions/10474124/replacing-spaces-with-nbsp/10474694
+		return this.nodeType == 3 // Text node
+	}).each(function(){
+		this.data = this.data.replace(/ (!|:|\?|;|»)/g, '\u00a0$1'); //  
+	});
+}, 400);
 
 var popUp = function(message, delay) {
     delay = delay || 5000;
